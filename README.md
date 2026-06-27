@@ -2,69 +2,92 @@
 A data-driven sports-tech platform celebrating Indian women achievers in sports, science, and tech — with AI-powered inspiration, live scores, and India's first interactive women's sports achievement map.
 💡 Why This Project?
 
-Every engineering student preparing for placements faces the same problem — they don't know where to start, what to learn, and how to track progress. Generic YouTube playlists and scattered resources waste months of preparation time.
+Women's sports receives less than 11% of total media coverage in India despite winning comparable Olympic medals to men. There was no single platform tracking Indian women's achievements across sports, science, and tech together.
 
-SkillBuilder solves this with personalized roadmaps based on job role and skill level, curated video resources for every topic, and a progress tracking system that keeps students accountable.
+Women In Race was built to close that gap — combining real sports data, AI technology, and data visualization to tell the stories that mainstream media ignores.
+
 
 ✨ Features
 
-👤 Onboarding & Personalization
+🏅 Athlete Profiles
 
 
-3-step onboarding wizard — college, branch, year, job aim, skill selection
-Job-role based skill recommendations (Software Developer, Data Scientist, DevOps, App Developer, Core Engineering, Product Manager)
-Pre-selected recommended skills based on career goal
-All data saved to Firebase Firestore per user account
-
-🗺️ Personalized Skill Roadmaps
-
-10 skills covered: DSA, Web Development, Python, Java, React, App Development, Core CS Subjects, Cloud Computing, System Design, Machine Learning
-Phase-wise structured roadmaps for each skill
-DSA has 3 levels — Beginner, Intermediate, Advanced — with different roadmaps per level
-Every topic has:
-
-✅ Checkbox to mark complete (saved to Firestore)
-🎥 Curated YouTube video link (specific videos, not search results)
-📝 Personal notes text area (saved to Firestore)
-Difficulty badge — Easy / Medium / Hard
+10+ detailed Indian women athlete profiles (PV Sindhu, Mary Kom, Mirabai Chanu, Hima Das and more)
+Career journey timelines, medal records, personal struggles and current status
+Community letters — users can write and read messages of support to athletes (Firebase)
+Bookmark favourite athletes (saved to Firestore per user account)
 
 
-📊 Progress Trackin
-
-Per-topic completion tracked in Firestore per user
-Phase progress bar (X/Y topics done per phase)
-Overall skill progress bar
-Dashboard stats — topics completed, skills in progress, quizzes taken
-🔥 Daily streak counter — increments on consecutive daily visits, resets on missed days
+📺 Live Sports Scores
 
 
-🧪 Quiz System
+Women's cricket live scorecard UI (India Women's matches)
+Recent results across cricket, badminton, tennis and athletics
+Upcoming match schedule
 
 
-8-question MCQ quiz per skill, 5 randomly selected per attempt
-Instant feedback — green for correct, red for wrong
-Best score and total attempts tracked in Firestore
-Available for all 10 skills
+🔬 Science & Tech Legends
+
+
+Profiles of Indian women in science (Kalpana Chawla, Tessy Thomas, Ritu Karidhal)
+Tech leaders (Falguni Nayar, Indra Nooyi)
+Career journey timelines and impact stories
+
+
+📊 Gap Dashboard — The Data Story
+
+
+4 interactive data visualizations built with Recharts:
+
+Olympic medals: India Women vs Men (2004–2020)
+Media coverage gap: 89% men vs 11% women
+Brand endorsement gap (₹ Crore comparison)
+Women's participation growth by sport (2000–2020)
+
+
+
+Shareable dashboard with copy link feature
+
+
+🗺️ Map of Champions
+
+
+Interactive India map built with React Simple Maps
+Each state colored by number of women champions produced
+Click any state → see all athletes from that state with sport and achievement
+States covered: Manipur, Telangana, Haryana, Assam, Maharashtra, Odisha, Kerala and more
+
+
+🤖 AI Inspire Me — The Showstopper
+
+
+Powered by Anthropic Claude API
+User enters their personal struggle, field, and what they need most
+AI matches them to the ONE athlete whose journey resonates with their specific situation
+Generates a personalized 200-word emotional message connecting the user's story to the athlete's
+Never gives a generic response — every output is unique
+
+
+📅 Achievements Feed
+
+
+Chronological feed of recent wins, records, and milestones
+Filter by sport type
+Importance badges for high-impact achievements
+
+
+🎯 Career Hub
+
+
+How to become a professional athlete in India (SAI, TOPS scheme, sports quota jobs)
+Women in STEM career paths (ISRO, DRDO, IITs)
+Scholarships table (Pragati, INSPIRE, Indira Gandhi, Santoor)
+Motivational quotes wall from women achievers
+
 
 🔐 Authentication
 
-Firebase Email/Password and Google Sign-In
-Protected routes — dashboard inaccessible without login
-Password reset via email
-New users → onboarding, returning users → dashboard directly
 
-
-🎨 Dashboard
-
-
-Personalized greeting (morning/afternoon/evening)
-Daily motivational quote (rotates by day of week)
-Skill summary cards with progress bars
-Collapsible sidebar on mobile
-Reset progress option with confirmation modal
-
-
-
-🛠️ Tech Stack
-
-LayerTechnologyFrontendReact 18 + ViteStylingTailwind CSS v3RoutingReact Router v6AuthenticationFirebase Auth (Google + Email)DatabaseFirebase Firestore (NoSQL)IconsLucide ReactHostingFirebase Hosting
+Google Sign-In and Email/Password via Firebase Auth
+Protected routes — community features require login
+User bookmarks and letters saved per account in Firestore
